@@ -5,10 +5,10 @@ on:
     - cron: "17 3 * * *"
   push:
     paths-ignore:
-      - "assets/github-stats.svg"
-      - "assets/top-langs.svg"
-      - "assets/activity.svg"
-      - "assets/streak.svg"
+      - "assets/github-stats-*.svg"
+      - "assets/top-langs-*.svg"
+      - "assets/activity-*.svg"
+      - "assets/streak-*.svg"
   workflow_dispatch:
 
 permissions:
@@ -21,16 +21,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Generate profile assets
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate dark & light profile assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
-        run: python scripts/generate_github_assets.py
+        run: python3 scripts/generate_github_assets.py
+
+      - name: Validate local SVG assets
+        run: python3 scripts/check_urls.py --local-only
 
       - name: Commit updated assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-langs.svg assets/activity.svg assets/streak.svg
-          git diff --cached --quiet || git commit -m "chore: update GitHub profile assets"
+          git add assets/github-stats-dark.svg assets/github-stats-light.svg assets/top-langs-dark.svg assets/top-langs-light.svg assets/activity-dark.svg assets/activity-light.svg assets/streak-dark.svg assets/streak-light.svg README.md
+          git diff --cached --quiet || git commit -m "chore: update GitHub profile assets [skip ci]"
           git push

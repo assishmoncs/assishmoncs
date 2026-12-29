@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="aboutTitle aboutDesc">
+  <title id="aboutTitle">About Assish - Developer Profile Bento Card</title>
+  <desc id="aboutDesc">Bento overview showcasing education at VIT Chennai, engineering focus, location, and contact links.</desc>
+  <defs>
+    <linearGradient id="abBg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="abAccent-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969da"/>
+      <stop offset="100%" stop-color="#1a7f37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="330" rx="20" fill="url(#abBg-light)" stroke="#d0d7de" stroke-width="1.4"/>
+
+  <!-- Header Row -->
+  <g transform="translate(48, 30)">
+    <rect width="154" height="24" rx="12" fill="rgba(9,105,218,0.10)" stroke="rgba(9,105,218,0.28)" stroke-width="1"/>
+    <text x="77" y="16" text-anchor="middle" fill="#0969da" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">DEVELOPER BRIEF</text>
+  </g>
+
+  <g transform="translate(946, 30)">
+    <rect width="206" height="24" rx="12" fill="rgba(26,127,55,0.10)" stroke="rgba(26,127,55,0.30)" stroke-width="1"/>
+    <circle cx="16" cy="12" r="3.8" fill="#1a7f37"/>
+    <text x="28" y="16" fill="#1a7f37" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.5">OPEN TO COLLABORATION</text>
+  </g>
+
+  <!-- Headline & Bio -->
+  <text x="48" y="92" fill="#1f2328" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="700">Engineering resilient full-stack systems, mobile apps, and developer tooling.</text>
+  <text x="48" y="120" fill="#59636e" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400">Computer Science undergraduate turning ambitious ideas into production-grade software — from P2P WebRTC engines to native Android apps.</text>
+
+  <rect x="48" y="142" width="1104" height="1.5" fill="url(#abAccent-light)" opacity="0.55"/>
+
+  <!-- 4-Column Bento Cards -->
+  <!-- 1: Education -->
+  <g transform="translate(48, 162)">
+    <rect width="262" height="134" rx="14" fill="#ffffff" stroke="#e5e9f0" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3.5" height="28" rx="1.75" fill="#0969da"/>
+    <!-- Graduation Cap Vector Icon -->
+    <g transform="translate(20, 18)" fill="none" stroke="#0969da" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3L2 8l10 5 10-5-10-5z"/>
+      <path d="M6 10.5v4.5c0 1.8 2.7 3 6 3s6-1.2 6-3v-4.5"/>
+    </g>
+    <text x="50" y="34" fill="#0969da" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">EDUCATION</text>
+    <text x="20" y="68" fill="#1f2328" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700">B.Tech in CSE</text>
+    <text x="20" y="92" fill="#59636e" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5">VIT Chennai</text>
+    <text x="20" y="114" fill="#1a7f37" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Computer Science &amp; Eng.</text>
+  </g>
+
+  <!-- 2: Focus -->
+  <g transform="translate(328, 162)">
+    <rect width="262" height="134" rx="14" fill="#ffffff" stroke="#e5e9f0" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3.5" height="28" rx="1.75" fill="#8250df"/>
+    <!-- Layers Vector Icon -->
+    <g transform="translate(20, 18)" fill="none" stroke="#8250df" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+      <polyline points="2 12 12 17 22 12"/>
+      <polyline points="2 17 12 22 22 17"/>
+    </g>
+    <text x="50" y="34" fill="#8250df" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">CURRENT FOCUS</text>
+    <text x="20" y="68" fill="#1f2328" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Full-Stack &amp; Mobile</text>
+    <text x="20" y="92" fill="#59636e" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5">Distributed &amp; Realtime</text>
+    <text x="20" y="114" fill="#1a7f37" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Developer Tooling</text>
+  </g>
+
+  <!-- 3: Location -->
+  <g transform="translate(608, 162)">
+    <rect width="262" height="134" rx="14" fill="#ffffff" stroke="#e5e9f0" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3.5" height="28" rx="1.75" fill="#1a7f37"/>
+    <!-- Map Pin Vector Icon -->
+    <g transform="translate(20, 18)" fill="none" stroke="#1a7f37" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+      <circle cx="12" cy="10" r="3"/>
+    </g>
+    <text x="50" y="34" fill="#1a7f37" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">LOCATION</text>
+    <text x="20" y="68" fill="#1f2328" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700">Tamil Nadu, India</text>
+    <text x="20" y="92" fill="#59636e" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5">IST (UTC+5:30)</text>
+    <text x="20" y="114" fill="#1a7f37" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500">Remote &amp; Global Ready</text>
+  </g>
+
+  <!-- 4: Contact -->
+  <g transform="translate(888, 162)">
+    <rect width="264" height="134" rx="14" fill="#ffffff" stroke="#e5e9f0" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3.5" height="28" rx="1.75" fill="#9a6700"/>
+    <!-- Mail Vector Icon -->
+    <g transform="translate(20, 18)" fill="none" stroke="#9a6700" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+    </g>
+    <text x="50" y="34" fill="#9a6700" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="0.8">PORTFOLIO &amp; CONTACT</text>
+    <text x="20" y="68" fill="#1f2328" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700">assishmoncs.tech</text>
+    <text x="20" y="92" fill="#59636e" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13">assishmoncs@gmail.com</text>
+    <text x="20" y="114" fill="#1a7f37" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500">LeetCode · LinkedIn</text>
+  </g>
+</svg>

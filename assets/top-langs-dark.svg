@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="195" viewBox="0 0 490 195" role="img" aria-label="Top Languages Breakdown">
+  <defs>
+    <linearGradient id="langsBg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <clipPath id="langBarClip-dark">
+      <rect x="24" y="54" width="442" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+  <rect width="100%" height="100%" rx="16" fill="url(#langsBg-dark)" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 24)">
+    <circle cx="5" cy="7" r="4.5" fill="#58a6ff"/>
+    <text x="17" y="11" fill="#58a6ff" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">TOP LANGUAGES</text>
+  </g>
+  <text x="466" y="34" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" font-weight="500">BY REPO SIZE</text>
+
+  <!-- Clipped Segmented Language Bar -->
+  <rect x="24" y="54" width="442" height="9" rx="4.5" fill="#21262d"/>
+  <g clip-path="url(#langBarClip-dark)">
+    <rect x="24.0" y="54" width="144.5" height="9" fill="#3178c6"/><rect x="168.5" y="54" width="114.9" height="9" fill="#f1e05a"/><rect x="283.5" y="54" width="59.2" height="9" fill="#e34c26"/><rect x="342.7" y="54" width="46.0" height="9" fill="#3572A5"/><rect x="388.7" y="54" width="25.6" height="9" fill="#A97BFF"/><rect x="414.3" y="54" width="24.3" height="9" fill="#563d7c"/>
+  </g>
+
+  <!-- Language Grid -->
+    <g transform="translate(24, 84)">
+      <circle cx="5" cy="6" r="4.5" fill="#3178c6"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">TypeScript</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#3178c6"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">32.7%</text>
+    </g>
+    <g transform="translate(24, 118)">
+      <circle cx="5" cy="6" r="4.5" fill="#e34c26"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">HTML</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="25" height="6" rx="3" fill="#e34c26"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">13.4%</text>
+    </g>
+    <g transform="translate(24, 152)">
+      <circle cx="5" cy="6" r="4.5" fill="#A97BFF"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Kotlin</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="10" height="6" rx="3" fill="#A97BFF"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">5.8%</text>
+    </g>
+    <g transform="translate(254, 84)">
+      <circle cx="5" cy="6" r="4.5" fill="#f1e05a"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">JavaScript</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="49" height="6" rx="3" fill="#f1e05a"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">26.0%</text>
+    </g>
+    <g transform="translate(254, 118)">
+      <circle cx="5" cy="6" r="4.5" fill="#3572A5"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Python</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="19" height="6" rx="3" fill="#3572A5"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">10.4%</text>
+    </g>
+    <g transform="translate(254, 152)">
+      <circle cx="5" cy="6" r="4.5" fill="#563d7c"/>
+      <text x="16" y="10" fill="#f0f6fc" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600">CSS</text>
+      <rect x="104" y="3" width="62" height="6" rx="3" fill="#21262d"/>
+      <rect x="104" y="3" width="10" height="6" rx="3" fill="#563d7c"/>
+      <text x="212" y="10" text-anchor="end" fill="#8b949e" font-family="'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="500">5.5%</text>
+    </g>
+</svg>
