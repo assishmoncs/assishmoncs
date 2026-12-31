@@ -31,7 +31,7 @@
 <p align="center">
   <!-- STATS-BADGES:START -->
   <img src="https://komarev.com/ghpvc/?username=assishmoncs&label=Profile%20Views&color=58a6ff&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Contributions-1,150%2B-3fb950?style=flat-square&logo=github" alt="Contributions" />
+  <img src="https://img.shields.io/badge/Contributions-1,200%2B-3fb950?style=flat-square&logo=github" alt="Contributions" />
   <img src="https://img.shields.io/badge/Public%20Repos-26-a371f7?style=flat-square&logo=git" alt="Public Repos" />
   <img src="https://img.shields.io/badge/Status-Open%20for%20Opportunities-238636?style=flat-square" alt="Status" />
   <!-- STATS-BADGES:END -->
